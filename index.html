@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>playeras.mediopunto - Playeras con Identidad</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <h1>playeras.<span>mediopunto</span></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li class="cart-icon">
+                        <a href="#" id="cart-toggle">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Carrito de Compras -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Los productos se agregarán aquí dinámicamente -->
+            <p class="empty-cart-message">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Completar Pedido</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">PLAYERAS CON <span class="highlight">IDENTIDAD</span></h2>
+                <p class="hero-subtitle">Diseños exclusivos, calidad premium. Expresa quien eres.</p>
+                <a href="#catalogo" class="btn-primary">VER COLECCIÓN</a>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder" style="background: linear-gradient(45deg, #2a2a2a, #1a1a1a);">
+                    <div style="display:flex; align-items:center; justify-content:center; height:100%; color:#888; font-size:1.2rem;">
+                         <img src="fotos para la pagina web/Aesthetic Poster Design _ Dark Minimal Edit _ Creative Graphic Designs idea_.jpg" alt="Playera destacada">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section class="catalog" id="catalogo">
+        <div class="container">
+            <h2 class="section-title">NUESTRAS <span class="highlight">PLAYERAS</span></h2>
+            <p class="section-subtitle">Selecciona tu diseño favorito</p>
+            
+            <div class="products-grid" id="products-grid">
+                <!-- Los productos se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Filosofía -->
+    <section class="philosophy" id="nosotros">
+        <div class="container">
+            <div class="philosophy-content">
+                <h2 class="philosophy-title">NUESTRA <span class="highlight">FILOSOFÍA</span></h2>
+                <blockquote class="philosophy-quote">
+                    "A veces está bien no saber cómo ser feliz. Vístete con autenticidad, expresa tu esencia. Encuentra tu estilo en la comodidad de lo que realmente eres."
+                </blockquote>
+                <div class="philosophy-author">
+                    <span>- playeras.mediopunto</span>
+                </div>
+            </div>
+            <div class="philosophy-image">
+                <div class="image-placeholder philosophy-img" style="background: linear-gradient(45deg, #333, #222);">
+                    <div style="display:flex; align-items:center; justify-content:center; height:100%; color:#888; font-size:1.2rem;">
+                       <img src="fotos para la pagina web/descarga.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">CONTACTO</h2>
+            <p class="section-subtitle">¿Tienes dudas o quieres un diseño personalizado?</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>stay with me</h3>
+                    <p>Estamos aquí para ayudarte con cualquier consulta sobre nuestros productos.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>ag6305065@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                
+                            
+                        </div>
+                    
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Tu email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Tu mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">ENVIAR MENSAJE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>playeras.<span>mediopunto</span></h2>
+                    <p class="footer-tagline">FROM HOME</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#catalogo">Catálogo</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; 2023 playeras.mediopunto. Todos los derechos reservados.</p>
+                    <p>Diseño inspirado en la autenticidad y expresión personal.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
